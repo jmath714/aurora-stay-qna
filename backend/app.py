@@ -189,7 +189,7 @@ def answer():
     model_name = data.get("model_name", "gpt-4o-mini")
     temperature = data.get("temperature", 0.0)
     top_p = data.get("top_p", 1.0)
-    max_tokens = data.get("max_tokens", 512)
+    max_tokens = data.get("max_tokens", 2048)
 
     # Run the complete RAG pipeline
     generated_answer, _ = rag(
